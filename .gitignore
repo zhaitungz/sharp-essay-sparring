@@ -1,0 +1,11 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Editor / tooling
+*.swp
+.zed/
+.vscode/
+
+# All Markdown essays (essays/**/*.md, cognitive-changelog.md, README.md)
+# are intentionally tracked.
